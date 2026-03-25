@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dfgyelfusk8l"]
+
+[ext_resource type="Texture2D" uid="uid://bxyjbp8uovqkb" path="res://floor.png" id="1_yh8r4"]
+
+[node name="Ground" type="StaticBody2D" unique_id=1665972010]
+
+[node name="Floor" type="Sprite2D" parent="." unique_id=1408500480]
+position = Vector2(582.99994, 632.74994)
+scale = Vector2(2.2084029, 0.20781243)
+texture = ExtResource("1_yh8r4")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="." unique_id=1427075329]
+position = Vector2(0, -25.708313)
+scale = Vector2(1, 1.024194)
+polygon = PackedVector2Array(-61, 610, -57, 672, 1211, 671, 1211, 611)

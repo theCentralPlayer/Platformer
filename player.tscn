@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://wkcam2kuolhf"]
+
+[ext_resource type="Texture2D" uid="uid://byg0ausrebpov" path="res://Screenshot_2026-03-25_211120-removebg-preview.png" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://dqj7yeah8iol6" path="res://player.gd" id="1_onrkg"]
+
+[node name="Player" type="CharacterBody2D" unique_id=246428642]
+script = ExtResource("1_onrkg")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=128856548]
+position = Vector2(98.999985, 553)
+scale = Vector2(0.27910045, 0.29725605)
+texture = ExtResource("1_4flbx")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1403789656]
+polygon = PackedVector2Array(73, 511, 79, 504, 120, 504, 125, 510, 125, 528, 123, 547, 122, 553, 115, 556, 115, 561, 117, 562, 117, 567, 112, 573, 112, 575, 110, 577, 110, 579, 115, 581, 115, 599, 115, 600, 84, 599, 83, 599, 83, 585, 81, 583, 81, 575, 76, 574, 76, 573, 76, 568, 77, 567, 77, 553, 80, 550, 77, 548, 74, 544, 73, 542)
