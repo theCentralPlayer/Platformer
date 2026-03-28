@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dfgyelfusk8l"]
 
 [ext_resource type="Texture2D" uid="uid://bxyjbp8uovqkb" path="res://floor.png" id="1_yh8r4"]
+[ext_resource type="Texture2D" uid="uid://dl8bkkraawx3o" path="res://hang ledge.png" id="2_t7tip"]
 
 [node name="Ground" type="StaticBody2D" unique_id=1665972010]
 
@@ -13,3 +14,13 @@ texture = ExtResource("1_yh8r4")
 position = Vector2(0, -25.708313)
 scale = Vector2(1, 1.024194)
 polygon = PackedVector2Array(-61, 610, -57, 672, 1211, 671, 1211, 611)
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=582532047]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D" unique_id=854981001]
+position = Vector2(1092.4375, 512)
+scale = Vector2(0.41603345, 0.28947374)
+texture = ExtResource("2_t7tip")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1438327515]
+polygon = PackedVector2Array(1023, 473, 1029, 463, 1161, 462, 1157, 552, 1150, 559, 1123, 563, 1098, 559, 1043, 517)
